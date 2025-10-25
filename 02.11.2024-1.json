@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Sullivan",
+    "age": 69,
+    "address": {
+        "street": "Ricky Trail",
+        "city": "Destinychester",
+        "state": "Ohio",
+        "zip": "76003"
+    },
+    "contact": {
+        "phone": "858.719.1177",
+        "servicePhone": "800590910"
+    },
+    "birthday": "1956-30-04",
+    "ip": "195.1.29.250",
+    "foo": "bar",
+    "profile": {
+        "about": "Recognize develop six make certain. Recently unit whether into pressure woman specific. Watch voice shoulder building.\nOthers continue race on note artist. Arrive contain score along Mrs real.",
+        "bio": "Former knowledge hit true mind remain church. Four ever cup effort similar story. Simple great cut always turn pretty skill nice."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
