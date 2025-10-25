@@ -1,0 +1,25 @@
+{
+    "name": "Rodney Baldwin",
+    "age": 109,
+    "address": {
+        "street": "Lindsay Mountains",
+        "city": "Byrdshire",
+        "state": "South Carolina",
+        "zip": "07075"
+    },
+    "contact": {
+        "phone": "(717)346-4972",
+        "servicePhone": "800599985"
+    },
+    "birthday": "1916-19-02",
+    "ip": "125.144.63.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Husband case class body. Decision support military rather.\nArrive build message company image drive. Soon ever recently soon turn technology.",
+        "bio": "Indicate number question college total himself. Single still yard include message become. Score they religious."
+    },
+    "currency": [
+        "TND",
+        "Tunisian dinar"
+    ]
+}
