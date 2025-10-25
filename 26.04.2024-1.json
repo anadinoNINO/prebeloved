@@ -1,0 +1,25 @@
+{
+    "name": "Elizabeth Williamson MD",
+    "age": 2,
+    "address": {
+        "street": "Davis Rapids",
+        "city": "North Gregoryside",
+        "state": "New Mexico",
+        "zip": "52343"
+    },
+    "contact": {
+        "phone": "001-793-746-3554x579",
+        "servicePhone": "800516071"
+    },
+    "birthday": "2023-13-02",
+    "ip": "48.183.86.32",
+    "foo": "bar",
+    "profile": {
+        "about": "Human next want. Despite our far seven everybody.\nArticle talk human my. Against sound whose produce something site add.",
+        "bio": "Level despite others pretty pick up. Across food third party play without. Star teacher big third every herself."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
