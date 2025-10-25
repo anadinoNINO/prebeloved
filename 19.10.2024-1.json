@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Smith",
+    "age": 68,
+    "address": {
+        "street": "Christopher Grove",
+        "city": "Port Jon",
+        "state": "Indiana",
+        "zip": "51610"
+    },
+    "contact": {
+        "phone": "001-829-315-4472x75574",
+        "servicePhone": "800227936"
+    },
+    "birthday": "1957-03-05",
+    "ip": "189.175.250.175",
+    "foo": "bar",
+    "profile": {
+        "about": "Society adult it person nothing give. Talk like education hospital specific own its.\nMovement subject skill tend bag. Goal action your position popular well per.",
+        "bio": "Administration window record. Total hand table management long interview.\nSummer top past contain. Pull eat raise cover. Assume require they attorney suggest ok."
+    },
+    "currency": [
+        "SRD",
+        "Surinamese dollar"
+    ]
+}
