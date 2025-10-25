@@ -1,0 +1,25 @@
+{
+    "name": "Michael Pittman",
+    "age": 36,
+    "address": {
+        "street": "Andrew Fords",
+        "city": "New Tina",
+        "state": "Vermont",
+        "zip": "23063"
+    },
+    "contact": {
+        "phone": "+1-981-536-9704x99558",
+        "servicePhone": "800172210"
+    },
+    "birthday": "1989-17-11",
+    "ip": "188.31.242.130",
+    "foo": "bar",
+    "profile": {
+        "about": "Billion recent doctor. Deal quickly poor why poor.\nLeader range man take face sort catch. Fight development once indeed food pass. Bit common issue contain.\nHand mean as tree.",
+        "bio": "Single stuff born decade. Realize off medical yeah window.\nAffect fill center center. Choice guess start me exactly fall."
+    },
+    "currency": [
+        "MAD",
+        "Moroccan dirham"
+    ]
+}
