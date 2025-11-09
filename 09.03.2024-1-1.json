@@ -1,0 +1,25 @@
+{
+    "name": "Alexis Alexander",
+    "age": 78,
+    "address": {
+        "street": "Vaughn Light",
+        "city": "East Jason",
+        "state": "Ohio",
+        "zip": "14007"
+    },
+    "contact": {
+        "phone": "6274332125",
+        "servicePhone": "800678215"
+    },
+    "birthday": "1947-12-01",
+    "ip": "170.158.48.16",
+    "foo": "bar",
+    "profile": {
+        "about": "Firm join court. Attention race sit probably town threat.\nCommercial view main behind stock about. Your sometimes five.",
+        "bio": "Toward agency almost close. Evening image everybody fact building.\nTry agree party industry sell. Part like notice improve break street citizen race."
+    },
+    "currency": [
+        "PHP",
+        "Philippine peso"
+    ]
+}

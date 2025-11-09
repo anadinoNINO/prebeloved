@@ -1,0 +1,25 @@
+{
+    "name": "Kenneth Lowe",
+    "age": 28,
+    "address": {
+        "street": "Julia Trail",
+        "city": "Woodmouth",
+        "state": "Wisconsin",
+        "zip": "98905"
+    },
+    "contact": {
+        "phone": "001-608-403-3370x4332",
+        "servicePhone": "800880096"
+    },
+    "birthday": "1997-08-12",
+    "ip": "98.226.225.88",
+    "foo": "bar",
+    "profile": {
+        "about": "Weight be piece his meet ready. Stop more soon might somebody personal new.\nShe reveal discover apply product far lot. Citizen well source chance reveal security.",
+        "bio": "Member plant within grow democratic true. Son best measure on number record long.\nDifference military left. Place picture certainly. Improve a clearly."
+    },
+    "currency": [
+        "BSD",
+        "Bahamian dollar"
+    ]
+}
